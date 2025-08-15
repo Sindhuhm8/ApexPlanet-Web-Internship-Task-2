@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">GalleryApp</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Gallery</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero pastel-bg">
+    <h1>Contact Us</h1>
+    <p>We'd love to hear from you!</p>
+  </header>
+
+  <!-- Contact Form -->
+  <section class="contact-container">
+    <form id="contact-form" novalidate>
+      <!-- Name -->
+      <div class="input-group">
+        <input type="text" id="name" placeholder=" " required />
+        <label for="name">Name</label>
+        <p class="error" id="err-name"></p>
+      </div>
+
+      <!-- Email -->
+      <div class="input-group">
+        <input type="email" id="email" placeholder=" " required />
+        <label for="email">Email</label>
+        <p class="error" id="err-email"></p>
+      </div>
+
+      <!-- Message -->
+      <div class="input-group">
+        <textarea id="message" placeholder=" " rows="4" required></textarea>
+        <label for="message">Message</label>
+        <p class="error" id="err-message"></p>
+      </div>
+
+      <!-- Submit -->
+      <button type="submit">Send Message</button>
+      <p class="form-status"></p>
+    </form>
+  </section>
+
+  <script src="contact.js"></script>
+</body>
+</html>

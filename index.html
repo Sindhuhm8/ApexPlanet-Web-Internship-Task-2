@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pastel Masonry Gallery</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">GalleryApp</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero pastel-bg">
+    <h1>Beautiful Masonry Gallery</h1>
+    <p>Soft colors, smooth animations, and a modern lightbox.</p>
+  </header>
+
+  <!-- Add image form -->
+  <section class="form-section">
+    <form id="img-form">
+      <input type="url" id="img-url" placeholder="Image URL" required />
+      <input type="text" id="img-caption" placeholder="Caption" required />
+      <button type="submit">Add Image</button>
+    </form>
+  </section>
+
+  <!-- Masonry Gallery -->
+  <main class="gallery masonry" id="gallery-grid"></main>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img id="lightbox-img" class="lightbox-content" />
+    <div id="lightbox-caption"></div>
+  </div>
+
+  <script src="gallery.js"></script>
+</body>
+</html>
